@@ -1,0 +1,20 @@
+! Title: UzbekList ✅
+! Version: 12March2026v1
+! Description: Filters to indicate haram telegram clients in search results
+
+! google.com:
+www.google.com##span[jsaction] > a[href]:where([href*="nekogram.app/"], [href*="octogram.me/"]) > h3::after:style(content: ' ❌ haram ❌ ' !important; color: red !important; font-weight: bold !important;)
+! Mobile:
+www.google.com##div[data-snc] a[href]:where([href*="nekogram.app/"], [href*="octogram.me/"]) div[role="link"] > span[dir]::after:style(content: ' ❌ haram ❌ ' !important; color: red !important; font-weight: bold !important;)
+
+! bing.com:
+www.bing.com##a[href][href*="&mediaurl="][target="_blank"][title][href^="/images/search?view=detail"]:where([href*="nekogram.app/"], [href*="octogram.me/"])::before:style(content: ' ❌ haram ❌ ' !important; color: red !important; font-weight: bold !important; font-size: large !important;)
+
+! duckduckgo.com:
+duckduckgo.com##a[href][data-testid="result-title-a"]:where([href*="nekogram.app/"], [href*="octogram.me/"])::after:style(content: ' ❌ haram ❌ ' !important; color: red !important; font-weight: bold !important;)
+
+! startpage.com:
+www.startpage.com##div.result > a.result-link[href]:where([href*="nekogram.app/"], [href*="octogram.me/"])::after:style(content: ' ❌ haram ❌ ' !important; color: red !important; font-weight: bold !important;)
+
+! search.brave.com:
+search.brave.com##a[href][class$="heading-serpresult"]:where([href*="nekogram.app/"], [href*="octogram.me/"])::after:style(content: ' ❌ haram ❌ ' !important; color: red !important; font-weight: bold !important;)
